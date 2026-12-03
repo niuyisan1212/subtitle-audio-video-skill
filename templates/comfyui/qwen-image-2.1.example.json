@@ -1,0 +1,40 @@
+{
+  "comfy_url": "http://127.0.0.1:8188",
+  "output_root": "D:/Comfy-Desktop/ComfyUI-Shared/output",
+  "filename_prefix": "my_video",
+  "manifest_path": "my_video_manifest.json",
+  "workflow": {
+    "qwen_image_native": true,
+    "text_encoder_class": "TextEncodeQwenImage21",
+    "clip_loader_class": "CLIPLoader",
+    "unet": "qwen_image_2.1-Q4_K.gguf",
+    "clip": "qwen3vl_8b_int8_convrot.safetensors",
+    "clip_type": "qwen_image",
+    "vae": "qwen_image_2.1_vae_bf16.safetensors",
+    "width": 1920,
+    "height": 1080,
+    "batch_size": 1,
+    "resolution": 1024,
+    "steps": 30,
+    "cfg": 1.5,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "denoise": 1.0,
+    "base_seed": 426213216604600
+  },
+  "prompt_defaults": {
+    "positive_prefix": "一幅宽幅横向的教学白板手绘插画，纯白色纸张背景，带有极其细微的自然纸纹，真实的彩色铅笔与马克笔手绘质感，略微抖动的炭黑色轮廓线，使用低饱和柔和桃橙色、浅薄荷绿色与少量暖黄色点缀。",
+    "positive_constraints": "所有元素自然分布在整张画布上，不刻意预留底部字幕区，不绘制字幕框、边框、横线、矩形或分隔线。画面中只出现指定文字，不生成其它随机文字或乱码。提示词中的双引号只是文字标记，不要把引号画出来。",
+    "positive_suffix": "手绘插画，构图连贯，物体简洁易识别，角色设计统一，视觉信息清晰，留白充足。",
+    "negative": ""
+  },
+  "images": [
+    {
+      "id": "S01",
+      "seed": 426213216604600,
+      "filename_prefix": "my_video/S01",
+      "positive": "在此填写本画面的完整场景描述，按画面位置和阅读顺序说明构图；图片中需要准确呈现的文字逐字写出并用双引号括起。",
+      "negative": ""
+    }
+  ]
+}
